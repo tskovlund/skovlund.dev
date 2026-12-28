@@ -136,7 +136,7 @@ export const home = {
   },
   bio: "I build software, explore rabbit holes, and write about it. When I'm not at a keyboard, I'm probably playing trombone, running, or enjoying life with my girlfriend Maud.",
   interests:
-    "Currently into declarative systems, giving AI agents more permissions than they probably deserve, and experimenting with self-hosted infrastructure. I'm a big believer in building personal tooling that compounds — every hour invested pays back across everything else.",
+    "Currently into declarative systems, disciplined AI coding workflows, and deterministic guardrails that keep agent-written code honest. I like building sharp personal tools that pay for themselves over time.",
   sections: {
     latestPosts: "Latest posts",
     seeAllPosts: "See all posts",
@@ -172,13 +172,13 @@ export const about = {
   currentWork: [
     "Right now I'm into ",
     links.nix,
-    ", AI coding agents, and self-hosted infrastructure. My computing environment is managed as code in my ",
+    ", AI coding agents, and spec-driven verification. My computing environment is managed as code in my ",
     links.nixConfig,
-    " setup, I run a ",
+    " setup, I run a small ",
     { label: "NixOS VPS", href: "/projects/miles-vps" },
-    " for observability and backups, and ",
+    " on the side, and ",
     { label: "this site", href: "/projects/skovlund-dev" },
-    " was built entirely by AI agents. I default to ",
+    " was built with AI agents. I default to ",
     { label: "Proton", href: "https://proton.me", external: true },
     ", ",
     { label: "Signal", href: "https://signal.org", external: true },
@@ -219,9 +219,9 @@ export const about = {
         href: "https://it-minds.dk",
         external: true,
       },
-      " (shipped code for LEGO, Danske Bank, Cordura) and built .NET microservices for energy trading at ",
+      " (shipped code for LEGO, Danske Bank, Cordura), built .NET microservices for energy trading at ",
       links.dc,
-      ". On the side: trombone in ",
+      ", and now build industrial software in the Netherlands at Sempro. On the side: trombone in ",
       links.nbb,
       ", chairman of ",
       {
@@ -243,10 +243,14 @@ export const about = {
   experience: [
     {
       year: "2026",
+      segments: ["Moved to the Netherlands — Software Engineer at Sempro"],
+    },
+    {
+      year: "2026",
       segments: [
         { label: "skovlund.dev", href: "/projects/skovlund-dev" },
         " + ",
-        { label: "personal infrastructure", href: "/projects/nix-config" },
+        { label: "personal tooling", href: "/projects/nix-config" },
         " via AI agents",
       ],
     },
@@ -551,15 +555,15 @@ export const paletteColorCount: number = 7;
 // ---------------------------------------------------------------------------
 
 export const footerMessages = [
-  "Currently somewhere between Aarhus and Nijmegen.",
-  "Powered by Nix, stubbornness, and recklessness.",
-  "Currently reading stack traces instead of that book I\u0027ve been meaning to pick up.",
+  "Based in Arnhem — originally from Denmark.",
+  "Powered by Nix and mild stubbornness.",
+  "Always one side project away from finishing the last one.",
   "The source code is probably more interesting than this footer.",
   "If you scrolled all the way down here, we should be friends.",
   "Trombonist. The big brass one. With the slide.",
-  "Coffee intake: concerning. Code output: correlated.",
-  "Fueled by mass-produced-strength coffee and questionable sleep schedules.",
-  "Somewhere on Watopia right now.",
+  "Spec first, code second — mostly.",
+  "Still learning Dutch. Slowly.",
+  "Out running — apparently that\u0027s what happens in your 30s.",
   "Producing music nobody asked for.",
 ];
 
